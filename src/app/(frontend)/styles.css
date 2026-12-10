@@ -1,4 +1,17 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
 @import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  :where(button, a, input, textarea, select):focus-visible {
+    outline: 2px solid #4380ec;
+    outline-offset: 2px;
+  }
+  button:enabled { cursor: pointer; }
+}
 
 .figma-custom-code-fragment {
   display: contents;
