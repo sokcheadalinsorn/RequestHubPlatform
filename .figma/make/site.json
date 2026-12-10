@@ -1,1 +1,10 @@
-{}
+{
+  "description": "Centralized request management platform for educational institutions that consolidates material, event, file, and copying requests into one system with real-time stock tracking and administrative oversight.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
